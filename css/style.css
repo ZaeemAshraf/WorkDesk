@@ -757,4 +757,43 @@ nav a:hover {
 
 .demo-account a:hover {
     background-color: #2878c7;
+}/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    /* Login and Register */
+    .login-page {
+        flex-direction: column;
+    }
+
+    .login-image {
+        width: 100%;
+        height: 220px;
+    }
+
+    .login-form {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    /* Dashboard */
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: auto;
+        padding: 15px;
+    }
+
+    .dashboard-content {
+        padding: 20px;
+    }
+
+    .dashboard-cards,
+    .project-list,
+    .dashboard-bottom,
+    .report-section {
+        grid-template-columns: 1fr;
+    }
+
 }
