@@ -759,41 +759,62 @@ nav a:hover {
     background-color: #2878c7;
 }/* Mobile Responsive Design */
 @media (max-width: 600px) {
-
-    /* Login and Register */
-    .login-page {
+    /* Navbar */
+    .navbar {
         flex-direction: column;
+        gap: 10px;
+        padding: 10px 4%;
+    }
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
     }
 
+    /* Hero */
+    .hero-content h1 { font-size: 28px; }
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Stats */
+    .stats { grid-template-columns: 1fr; }
+
+    /* How it works */
+    .steps {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .steps div:not(:last-child)::after { display: none; }
+
+    /* Footer */
+    .footer { grid-template-columns: 1fr; }
+
+    /* Login */
+    .login-page { flex-direction: column; }
     .login-image {
         width: 100%;
-        height: 220px;
+        height: 180px;
     }
-
     .login-form {
         width: 100%;
-        padding: 25px 20px;
+        padding: 25px 5%;
     }
 
-    /* Dashboard */
-    .dashboard {
-        flex-direction: column;
-    }
-
+    /* Dashboard sidebar as a horizontal strip */
     .sidebar {
-        width: auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
         padding: 15px;
     }
-
-    .dashboard-content {
-        padding: 20px;
+    .sidebar h2 {
+        width: 100%;
+        margin: 0 0 5px;
     }
 
-    .dashboard-cards,
-    .project-list,
-    .dashboard-bottom,
-    .report-section {
-        grid-template-columns: 1fr;
-    }
-
+    /* Reports */
+    .earning-item { grid-template-columns: 70px 1fr 55px; }
 }
+
