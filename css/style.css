@@ -740,4 +740,21 @@ nav a:hover {
 
 .earning-item strong {
     color: #102a43;
+}.demo-account {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.demo-account a {
+    display: inline-block;
+    background-color: #102a43;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 8px;
+}
+
+.demo-account a:hover {
+    background-color: #2878c7;
 }
